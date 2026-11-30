@@ -1,3 +1,6 @@
+[[test]], [[prova]]
+Prova
+
 [[messaggio]], [[sms]]
 mammt è a mi
 
