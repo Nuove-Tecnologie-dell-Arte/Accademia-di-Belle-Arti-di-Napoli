@@ -1,3 +1,45 @@
+[[ascolto]], [[comunicazione]]
+Lasciare che l’altro dica quello che ha da dire
+
+[[relazione]], [[socializzazione]]
+Relazionarsi
+
+[[perspective]], [[problemi]]
+Pensare a come gli altri approcciano i problemi
+
+[[tempo relativo]], [[fisica]]
+Ricordarsi che il tempo è relativo
+
+[[futuro]], [[disinnescare]]
+Pratiche per disinnescare un futuro che sembra già scritto
+
+[[ciao]], [[saluto]]
+yoo
+
+[[errore]], [[problema]]
+Errore!
+
+[[futuro]], [[prospettiva]]
+Pratiche per disinnescare un futuro che sembra già scritto
+
+[[messaggio]], [[testo]]
+Pronto
+
+[[prova]], [[definitiva]]
+Prova definitiva
+
+[[modificato]], [[titolo]]
+Titolo modificato!
+
+[[fuoco]], [[incendio]]
+🔥🔥
+
+[[palle]], [[biliardo]]
+Palle
+
+[[prova]], [[testing]]
+Prova
+
 [[test]], [[prova]]
 Prova
 
